@@ -1,0 +1,23 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+void Display(int iNo)
+{
+    static char ch = 'a';
+    if(iNo>0)
+    {
+        printf("%c\t",ch);
+        ch++;
+        Display(iNo-1);
+    }
+}
+
+int main()
+{
+    int iValue = 0;
+
+    printf("Enter Number: ");
+    scanf("%d",&iValue);
+
+    Display(iValue);
+}
